@@ -1,0 +1,13 @@
+node_modules/
+.DS_Store
+
+# Generated for Storybook only (rebuilt by npm run build / storybook)
+.storybook/design-tokens/
+public/
+*storybook.log
+storybook-static
+*.tgz
+*.zip
+
+# Claude Code session files (local only)
+.claude/

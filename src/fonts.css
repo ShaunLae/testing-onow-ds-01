@@ -1,0 +1,6 @@
+/* Inter 3.19, the version Figma draws with (Google Fonts serves Inter 4,
+   whose text is slightly narrower). Import once at the app root:
+   import 'tds-testing-01/fonts.css'; */
+@import '@fontsource/inter/400.css';
+@import '@fontsource/inter/500.css';
+@import '@fontsource/inter/600.css';

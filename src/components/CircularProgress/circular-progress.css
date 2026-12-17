@@ -1,0 +1,25 @@
+/* The color comes from build/css/tokens.css. 32px is the component's size
+   in Figma; the Button uses it at 16px. */
+
+.tds-circular-progress {
+  --tds-cp-size: 32px;
+
+  display: inline-flex;
+  flex-shrink: 0;
+  width: var(--tds-cp-size);
+  height: var(--tds-cp-size);
+  color: var(--color-icon-info-default);
+  vertical-align: middle;
+}
+
+.tds-circular-progress--16 { --tds-cp-size: 16px; }
+
+/* Figma keeps a 2px gap around the ring at every size, so the 32px ring
+   drawing (28px wide) is scaled to fit the box minus that gap. */
+.tds-circular-progress__ring {
+  width: 100%;
+  height: 100%;
+  background-color: currentColor;
+  -webkit-mask: var(--tds-ring) center / calc((var(--tds-cp-size) - 4px) * 32 / 28) no-repeat;
+  mask: var(--tds-ring) center / calc((var(--tds-cp-size) - 4px) * 32 / 28) no-repeat;
+}

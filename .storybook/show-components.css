@@ -1,0 +1,35 @@
+/* "Show components" toolbar toggle: outlines every TDS component in the
+   story, like Figma's instance outlines. Each nesting level gets its own
+   color, and the hovered component gets a thicker line plus a label with
+   its full path (e.g. Button › Icon Container).
+   Only for Storybook; not part of any component. */
+
+html[data-show-components] [data-component] {
+  outline: var(--border-width-1) dashed var(--color-outline-new-default);
+  outline-offset: 0;
+}
+html[data-show-components] [data-component] [data-component] {
+  outline-color: var(--color-outline-accent-pink-default);
+}
+html[data-show-components] [data-component] [data-component] [data-component] {
+  outline-color: var(--color-outline-accent-aqua-default);
+}
+html[data-show-components] [data-component].is-inspected {
+  outline-style: solid;
+  outline-width: var(--border-width-2);
+}
+
+.sb-component-label {
+  position: fixed;
+  z-index: 10000;
+  pointer-events: none;
+  padding: var(--spacing-2) var(--spacing-4);
+  border-radius: var(--border-radius-2);
+  background: var(--color-bg-new-enabled);
+  color: var(--color-text-inverse);
+  font-family: var(--font-family-caption);
+  font-size: var(--typography-size-caption2);
+  line-height: var(--typography-line-height-caption2);
+  font-weight: var(--typography-weight-caption2);
+  white-space: nowrap;
+}

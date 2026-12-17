@@ -1,0 +1,39 @@
+/* Every color and radius comes from build/css/tokens.css. The box is the
+   icon's own size (12/16/24/32) with no padding, as in Figma. The outline is
+   an inset shadow so it sits inside the box like Figma's inside stroke. */
+
+.tds-icon-container {
+  --tds-icon-size: 16px;
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: var(--tds-icon-size);
+  height: var(--tds-icon-size);
+  border-radius: var(--border-radius-4);
+  color: var(--color-icon-default);
+}
+
+.tds-icon-container--12 { --tds-icon-size: 12px; border-radius: var(--border-radius-2); }
+.tds-icon-container--16 { --tds-icon-size: 16px; }
+.tds-icon-container--24 { --tds-icon-size: 24px; }
+.tds-icon-container--32 { --tds-icon-size: 32px; }
+
+.tds-icon-container--circle { border-radius: var(--border-radius-circle); }
+
+.tds-icon-container--standard.tds-icon-container--circle {
+  background: var(--color-bg-default);
+}
+
+.tds-icon-container--outlined {
+  box-shadow: inset 0 0 0 var(--border-width-1) var(--color-outline-subtle);
+}
+
+.tds-icon-container__icon {
+  width: 100%;
+  height: 100%;
+  background-color: currentColor;
+  -webkit-mask: var(--tds-icon) center / contain no-repeat;
+  mask: var(--tds-icon) center / contain no-repeat;
+}

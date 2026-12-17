@@ -1,0 +1,396 @@
+/**
+ * Do not edit directly, this file was auto-generated.
+ */
+
+:root {
+  --palette-blue-100: #EDF5FD;
+  --palette-blue-200: #D2E5F9;
+  --palette-blue-300: #8ABDF0;
+  --palette-blue-400: #549FE9;
+  --palette-blue-500: #338CE5;
+  --palette-blue-600: #006FDE;
+  --palette-blue-700: #0065CA;
+  --palette-blue-800: #004F9E;
+  --palette-blue-900: #003D7A;
+  --palette-blue-1000: #002F5D;
+  --palette-red-100: #FFF5F5;
+  --palette-red-200: #FECDD0;
+  --palette-red-300: #FE9B9B;
+  --palette-red-400: #FD6D6D;
+  --palette-red-500: #FD5151;
+  --palette-red-600: #FC2525;
+  --palette-red-700: #E52222;
+  --palette-red-800: #B31A1A;
+  --palette-red-900: #8B1414;
+  --palette-red-1000: #6A1010;
+  --palette-orange-100: #FFF9F5;
+  --palette-orange-200: #FFE1CC;
+  --palette-orange-300: #FFC49B;
+  --palette-orange-400: #FFA96D;
+  --palette-orange-500: #FF9851;
+  --palette-orange-600: #FF7E25;
+  --palette-orange-700: #E87322;
+  --palette-orange-800: #B5591A;
+  --palette-orange-900: #8C4514;
+  --palette-orange-1000: #6B3510;
+  --palette-light-blue-100: #EBF5FF;
+  --palette-light-blue-200: #CCE5FF;
+  --palette-light-blue-300: #A3CFFF;
+  --palette-light-blue-400: #78B9FF;
+  --palette-light-blue-500: #5EACFF;
+  --palette-light-blue-600: #3697FF;
+  --palette-light-blue-700: #3189E8;
+  --palette-light-blue-800: #266BB5;
+  --palette-light-blue-900: #1E538C;
+  --palette-light-blue-1000: #173F6B;
+  --palette-green-100: #EAF6EC;
+  --palette-green-200: #DBF0E0;
+  --palette-green-300: #9CD7A9;
+  --palette-green-400: #6FC482;
+  --palette-green-500: #53B96A;
+  --palette-green-600: #28A745;
+  --palette-green-700: #24983F;
+  --palette-green-800: #1C7731;
+  --palette-green-900: #165C26;
+  --palette-green-1000: #11461D;
+  --palette-purple-100: #EEEBFF;
+  --palette-purple-200: #E0D8FD;
+  --palette-purple-300: #C3B5FD;
+  --palette-purple-400: #A893FC;
+  --palette-purple-500: #977EFB;
+  --palette-purple-600: #7D5EFA;
+  --palette-purple-700: #7256E4;
+  --palette-purple-800: #5943B2;
+  --palette-purple-900: #45348A;
+  --palette-purple-1000: #352769;
+  --palette-yellow-100: #FEF9E8;
+  --palette-yellow-200: #FEF3CD;
+  --palette-yellow-300: #FCE494;
+  --palette-yellow-400: #FBD864;
+  --palette-yellow-500: #FAD145;
+  --palette-yellow-600: #F9C517;
+  --palette-yellow-700: #E3B315;
+  --palette-yellow-800: #B18C10;
+  --palette-yellow-900: #896C0D;
+  --palette-yellow-1000: #69530A;
+  --palette-pink-100: #FFF5FA;
+  --palette-pink-200: #FFD6EA;
+  --palette-pink-300: #FFAAD3;
+  --palette-pink-400: #FF84BF;
+  --palette-pink-500: #FF6CB3;
+  --palette-pink-600: #FF47A0;
+  --palette-pink-700: #E84192;
+  --palette-pink-800: #B53272;
+  --palette-pink-900: #8C2758;
+  --palette-pink-1000: #6B1E43;
+  --palette-mint-100: #E5FBF9;
+  --palette-mint-200: #CEF8F4;
+  --palette-mint-300: #8BEEE4;
+  --palette-mint-400: #56E6D8;
+  --palette-mint-500: #35E1D1;
+  --palette-mint-600: #03DAC5;
+  --palette-mint-700: #03C6B3;
+  --palette-mint-800: #029B8C;
+  --palette-mint-900: #02786C;
+  --palette-mint-1000: #015C53;
+  --palette-aqua-100: #E9FBFD;
+  --palette-aqua-200: #D0F6FB;
+  --palette-aqua-300: #98EBF6;
+  --palette-aqua-400: #68E2F2;
+  --palette-aqua-500: #4BDCEF;
+  --palette-aqua-600: #1ED3EB;
+  --palette-aqua-700: #1BC0D6;
+  --palette-aqua-800: #1596A7;
+  --palette-aqua-900: #117481;
+  --palette-aqua-1000: #0D5963;
+  --palette-neutral-0: #FFFFFF;
+  --palette-neutral-50: #F5F6F7;
+  --palette-neutral-100: #ECEDEF;
+  --palette-neutral-200: #E0E2E5;
+  --palette-neutral-300: #C3C7CD;
+  --palette-neutral-400: #B5BAC1;
+  --palette-neutral-500: #8C939F;
+  --palette-neutral-600: #707987;
+  --palette-neutral-700: #475365;
+  --palette-neutral-800: #2A384D;
+  --palette-neutral-900: #1C2A41;
+  --palette-neutral-1000: #101F37;
+  --palette-neutral-50-a: rgba(16, 31, 55, 0.04);
+  --palette-neutral-100-a: rgba(16, 31, 55, 0.08);
+  --palette-neutral-200-a: rgba(16, 31, 55, 0.13);
+  --palette-neutral-300-a: rgba(16, 31, 55, 0.25);
+  --palette-neutral-400-a: rgba(16, 31, 55, 0.31);
+  --palette-neutral-500-a: rgba(16, 31, 55, 0.48);
+  --spacing-0: 0px;
+  --spacing-2: 2px;
+  --spacing-4: 4px;
+  --spacing-8: 8px;
+  --spacing-12: 12px;
+  --spacing-16: 16px;
+  --spacing-24: 24px;
+  --spacing-32: 32px;
+  --spacing-48: 48px;
+  --spacing-64: 64px;
+  --spacing-negative-4: -4px;
+  --spacing-negative-8: -8px;
+  --border-radius-2: 2px;
+  --border-radius-4: 4px;
+  --border-radius-8: 8px;
+  --border-radius-16: 16px;
+  --border-radius-circle: 1000px;
+  --border-width-1: 1px;
+  --border-width-2: 2px;
+  --border-width-05: 0px;
+  --font-family-heading: Inter;
+  --font-family-body: Inter;
+  --font-family-caption: Inter;
+  --font-family-label: Inter;
+  --font-weight-regular: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --font-size-8: 8px;
+  --font-size-11: 11px;
+  --font-size-12: 12px;
+  --font-size-14: 14px;
+  --font-size-16: 16px;
+  --font-size-20: 20px;
+  --font-size-24: 24px;
+  --font-size-32: 32px;
+  --font-size-64: 64px;
+  --font-line-height-12: 12px;
+  --font-line-height-16: 16px;
+  --font-line-height-20: 20px;
+  --font-line-height-24: 24px;
+  --font-line-height-32: 32px;
+  --font-line-height-40: 40px;
+  --font-line-height-80: 80px;
+  --color-text-inverse: var(--palette-neutral-0); /** Use for text that require a lighter color to ensure visibility and contrast on bold backgrounds */
+  --color-text-disabled: var(--palette-neutral-400-a); /** Use for text in a disabled or inactive state of the element */
+  --color-text-subtlest: var(--palette-neutral-300); /** Use for secondary text such as description, navigation, subtle button links, input field labels, and all caps subheadings. */
+  --color-text-subtle: var(--palette-neutral-500); /** Use for tertiary text such as meta-data, breadcrumbs, input field placeholder and helper text. */
+  --color-text-default: var(--palette-neutral-700); /** Use for normal text such as body copy, paragraph and neutral buttons. */
+  --color-text-bold: var(--palette-neutral-800); /** Use for important text such as headers, titles and important information */
+  --color-text-brand-bold: var(--palette-blue-800); /** Use for text to indicate important brand-related information such as product names, slogans, or key messaging. */
+  --color-text-brand-default: var(--palette-blue-600); /** Use for text within primary components with a subtle background hue */
+  --color-text-danger-bold: var(--palette-red-800); /** Use for text that require bold emphasis to indicate critical actions or errors to users. */
+  --color-text-danger-default: var(--palette-red-600); /** Use for text to indicate critical actions or errors to users. */
+  --color-text-success-bold: var(--palette-green-800); /** Use for text that require bold emphasis to indicate a favorable outcome such as input field success messaging. */
+  --color-text-success-default: var(--palette-green-600); /** Use for text to indicate a favorable outcome such as input field success messaging. */
+  --color-text-info-bold: var(--palette-light-blue-800); /** Use for text that require bold emphasis to provide extra information, explanations, or context for users, such as links or numerical data */
+  --color-text-info-default: var(--palette-light-blue-600); /** Use for text to provide extra information, explanations, or context for users, such as links or numerical data */
+  --color-text-info-subtle: var(--palette-light-blue-400); /** Use for text that require subtle emphasis to provide extra information, explanations, or context for users, such as links or numerical data */
+  --color-text-warning-bold: var(--palette-orange-800); /** Use for text that require bold emphasis to indicate caution, notices, or non-critical alerts to users. */
+  --color-text-warning-default: var(--palette-orange-600); /** Use for text to indicate caution, notices, or non-critical alerts to users. */
+  --color-text-warning-subtle: var(--palette-orange-400); /** Use for text that require subtle emphasis to indicate caution, notices, or non-critical alerts to users. */
+  --color-text-new-bold: var(--palette-purple-800); /** Use for text that require bold emphasis to indicate new or recently modified information to users. */
+  --color-text-new-default: var(--palette-purple-600); /** Use for text to indicate new or recently modified information to users. */
+  --color-text-new-subtle: var(--palette-purple-400); /** Use for text that require subtle emphasis to indicate new or recently modified information to users. */
+  --color-text-update-bold: var(--palette-yellow-800); /** Use for text that require bold emphasis to indicate recently refreshed or updated information to users */
+  --color-text-update-default: var(--palette-yellow-600); /** Use for text to indicate recently refreshed or updated information to users */
+  --color-text-update-subtle: var(--palette-yellow-400); /** Use for text that require subtle emphasis to indicate recently refreshed or updated information to users */
+  --color-text-accent-pink-bold: var(--palette-pink-800); /** Use for text that require bold emphasis on subtlest pink accent backgrounds when there is no meaning tied to the color such as hover state of tag components */
+  --color-text-accent-pink-default: var(--palette-pink-600); /** Use for text on subtlest pink accent backgrounds when there is no meaning tied to the color such as tag components */
+  --color-text-accent-pink-subtle: var(--palette-pink-400); /** Use for text that require a subtle emphasis on subtlest pink accent backgrounds when there is no meaning tied to the color such as disabled state of tag components */
+  --color-text-accent-aqua-bold: var(--palette-aqua-800); /** Use for text that require bold emphasis on subtlest aqua accent backgrounds when there is no meaning tied to the color */
+  --color-text-accent-aqua-default: var(--palette-aqua-600); /** Use for text on subtlest aqua accent backgrounds when there is no meaning tied to the color */
+  --color-text-accent-aqua-subtle: var(--palette-aqua-400); /** Use for text that require a subtle emphasis on subtlest aqua accent backgrounds when there is no meaning tied to the color */
+  --color-text-accent-mint-bold: var(--palette-mint-800); /** Use for text that require bold emphasis on subtlest mint accent backgrounds when there is no meaning tied to the color */
+  --color-text-accent-mint-default: var(--palette-mint-600); /** Use for text on subtlest mint accent backgrounds when there is no meaning tied to the color */
+  --color-text-accent-mint-subtle: var(--palette-mint-400); /** Use for text that require a subtle emphasis on subtlest mint accent backgrounds when there is no meaning tied to the color */
+  --color-text-link-enabled: var(--palette-light-blue-600); /** Use for link in enabled state */
+  --color-text-link-visited: var(--palette-purple-700); /** Use for link in visited state */
+  --color-icon-inverse: var(--palette-neutral-0); /** Use for icon that require a lighter color to ensure visibility and contrast on bold backgrounds */
+  --color-icon-disabled: var(--palette-neutral-400-a); /** Use for icon in a disabled or inactive state */
+  --color-icon-subtlest: var(--palette-neutral-300); /** Use for icon that require a subtle emphasis to place on neutral subtle, or colorless background components such as icon-only buttons or icons within chips. */
+  --color-icon-subtle: var(--palette-neutral-500); /** Use for icon that require a subtle emphasis to place on neutral subtle, or colorless background components such as icon-only buttons or icons within chips. */
+  --color-icon-default: var(--palette-neutral-700); /** Use for icon placed on neutral subtle, or colorless background components, such as icon-only buttons or icons within chips. */
+  --color-icon-bold: var(--palette-neutral-800); /** Use for icon that require bold emphasis such as headers, titles and important information */
+  --color-icon-brand-bold: var(--palette-blue-800);
+  --color-icon-brand-default: var(--palette-blue-600); /** Use for icon within primary components with a subtle background hue */
+  --color-icon-brand-subtle: var(--palette-blue-400); /** Use for icon that require a subtle emphasis to indicate important brand-related information */
+  --color-icon-danger-bold: var(--palette-red-800);
+  --color-icon-danger-default: var(--palette-red-600); /** Use for icon to indicate critical actions or errors to users. */
+  --color-icon-danger-subtle: var(--palette-red-400); /** Use for icon that require a subtle emphasis to indicate critical actions or errors to users. */
+  --color-icon-success-bold: var(--palette-green-800);
+  --color-icon-success-default: var(--palette-green-600); /** Use for icon to provide extra information, explanations, or context for users, such as links or numerical data */
+  --color-icon-success-subtle: var(--palette-green-400); /** Use for icon that require a subtle emphasis to provide extra information, explanations, or context for users, such as links or numerical data */
+  --color-icon-success-subtlest: var(--palette-green-200);
+  --color-icon-info-bold: var(--palette-light-blue-800);
+  --color-icon-info-default: var(--palette-light-blue-600); /** Use for icon to indicate new or recently modified information to users. */
+  --color-icon-info-subtle: var(--palette-light-blue-400); /** Use for icon that require a subtle emphasis to indicate new or recently modified information to users. */
+  --color-icon-warning-bold: var(--palette-orange-800);
+  --color-icon-warning-default: var(--palette-orange-600); /** Use for icon to indicate a favorable outcome such as input field success messaging. */
+  --color-icon-warning-subtle: var(--palette-orange-400); /** Use for icon that require a subtle emphasis to indicate a favorable outcome such as input field success messaging. */
+  --color-icon-new-bold: var(--palette-purple-800);
+  --color-icon-new-default: var(--palette-purple-600); /** Use for icon to signify caution, notices, or non-critical alerts to users. */
+  --color-icon-new-subtle: var(--palette-purple-400); /** Use for icon that require a subtle emphasis to signify caution, notices, or non-critical alerts to users. */
+  --color-icon-update-bold: var(--palette-yellow-800);
+  --color-icon-update-default: var(--palette-yellow-600); /** Use for icon to indicate recently refreshed or updated information to users */
+  --color-icon-update-subtle: var(--palette-yellow-400); /** Use for icon that require a subtle emphasis to indicate recently refreshed or updated information to users */
+  --color-icon-accent-pink-bold: var(--palette-pink-800);
+  --color-icon-accent-pink-default: var(--palette-pink-600); /** Use for icon on subtlest pink accent backgrounds when there is no meaning tied to the color */
+  --color-icon-accent-pink-subtle: var(--palette-pink-400); /** Use for icon that require a subtle emphasis on subtlest pink accent backgrounds when there is no meaning tied to the color */
+  --color-icon-accent-mint-bold: var(--palette-mint-800);
+  --color-icon-accent-mint-default: var(--palette-mint-600); /** Use for icon on subtlest mint accent backgrounds when there is no meaning tied to the color */
+  --color-icon-accent-mint-subtle: var(--palette-mint-400); /** Use for icon that require a subtle emphasis on subtlest mint accent backgrounds when there is no meaning tied to the color */
+  --color-icon-accent-aqua-bold: var(--palette-aqua-800);
+  --color-icon-accent-aqua-default: var(--palette-aqua-600); /** Use for icon on subtlest aqua accent backgrounds when there is no meaning tied to the color */
+  --color-icon-accent-aqua-subtle: var(--palette-aqua-400); /** Use for icon that require a subtle emphasis on subtlest aqua accent backgrounds when there is no meaning tied to the color */
+  --color-bg-inverse: var(--palette-neutral-0); /** Use for background that require a lighter color to ensure visibility and contrast against dark or colored foreground elements. */
+  --color-bg-default: var(--palette-neutral-50); /** Use for default background of large UI interfaces such as main background of whole page */
+  --color-bg-selected: var(--palette-neutral-50); /** Use for background in a selected state of the element such as selected menu item */
+  --color-bg-hovered: var(--palette-blue-100); /** Use for background in a hovered state of the element such as hovered menu item */
+  --color-bg-disabled: var(--palette-neutral-200-a); /** Use for background in a disabled or inactive state of the element */
+  --color-bg-brand-enabled: var(--palette-blue-600); /** Use for background in a enabled state of the element to indicate primary actions or features such as background of main CTA buttons */
+  --color-bg-brand-hovered: var(--palette-blue-500); /** Use for background in a hovered state of the element to indicate primary actions or features */
+  --color-bg-brand-focused: var(--palette-blue-800); /** Use for background in a focused state of the element to indicate primary actions or features */
+  --color-bg-brand-subtle-enabled: var(--palette-blue-100); /** Use for background in a enabled state of the element that require a subtle emphasis to indicate primary actions or features such as standard main CTA button */
+  --color-bg-brand-subtle-hovered: var(--palette-blue-200); /** Use for background in a hovered state of the element that require a subtle emphasis to indicate primary actions or features */
+  --color-bg-neutral-enabled: var(--palette-neutral-600); /** Use for background in a enabled state of the element to indicate secondary actions or feature */
+  --color-bg-neutral-hovered: var(--palette-neutral-500); /** Use for background in a hovered state of the element to indicate secondary actions or feature */
+  --color-bg-neutral-focused: var(--palette-neutral-800); /** Use for background in a focused state of the element to indicate secondary actions or feature */
+  --color-bg-neutral-disabled: var(--palette-neutral-300); /** Use for background in a disabled or inactive state of the element to indicate secondary actions or feature */
+  --color-bg-neutral-subtle-enabled: var(--palette-neutral-100); /** Use for background in a enabled state of the element that require a subtle emphasis to indicate secondary actions or feature */
+  --color-bg-neutral-subtle-hovered: var(--palette-neutral-200); /** Use for background in a hovered state of the element that require a subtle emphasis to indicate secondary actions or feature */
+  --color-bg-danger-enabled: var(--palette-red-600); /** Use for background in a enabled state of the element that require a subtle emphasis to indicate critical actions or errors to users. */
+  --color-bg-danger-hovered: var(--palette-red-500); /** Use for background in a hovered state of the element that require a subtle emphasis to indicate critical actions or errors to users. */
+  --color-bg-danger-focused: var(--palette-red-800); /** Use for background in a focused state of the element to indicate critical actions or errors to users. */
+  --color-bg-danger-subtle-enabled: var(--palette-red-100); /** Use for background in a enabled state of the element that require a subtle emphasis to indicate critical actions or errors to users. */
+  --color-bg-danger-subtle-hovered: var(--palette-red-200); /** Use for background in a hovered state of the element that require a subtle emphasis to indicate critical actions or errors to users. */
+  --color-bg-success-enabled: var(--palette-green-600); /** Use for background in a enabled state of the element to indicate a favorable outcome */
+  --color-bg-success-hovered: var(--palette-green-500); /** Use for background in a hovered state of the element to indicate a favorable outcome */
+  --color-bg-success-focused: var(--palette-green-700); /** Use for background in a focused state of the element to indicate a favorable outcome */
+  --color-bg-success-subtle-enabled: var(--palette-green-100); /** Use for background in a enabled state of the element that require a subtle emphasis to indicate a favorable outcome */
+  --color-bg-success-subtle-hovered: var(--palette-green-200); /** Use for background in a hovered state of the element that require a subtle emphasis to indicate a favorable outcome */
+  --color-bg-success-subtle-disabled: var(--palette-green-300);
+  --color-bg-info-enabled: var(--palette-light-blue-600); /** Use for background in a enabled state of the element to provide extra information, explanations, or context for users, */
+  --color-bg-info-hovered: var(--palette-light-blue-500); /** Use for background in a hovered state of the element to provide extra information, explanations, or context for users, */
+  --color-bg-info-subtle-enabled: var(--palette-light-blue-100); /** Use for background in a enabled state of the element that require a subtle emphasis to provide extra information, explanations, or context for users, */
+  --color-bg-info-subtle-hovered: var(--palette-light-blue-200); /** Use for background in a hovered state of the element that require a subtle emphasis to provide extra information, explanations, or context for users, */
+  --color-bg-info-subtle-focused: var(--palette-light-blue-200);
+  --color-bg-warning-enabled: var(--palette-orange-600); /** Use for background in a enabled state of the element to signify caution, notices, or non-critical alerts to users. */
+  --color-bg-warning-hovered: var(--palette-orange-500); /** Use for background in a hovered state of the element to signify caution, notices, or non-critical alerts to users. */
+  --color-bg-warning-subtle-enabled: var(--palette-orange-100); /** Use for background in a enabled state of the element that require a subtle emphasis to signify caution, notices, or non-critical alerts to users. */
+  --color-bg-warning-subtle-hovered: var(--palette-orange-200); /** Use for background in a hovered state of the element that require a subtle emphasis to signify caution, notices, or non-critical alerts to users. */
+  --color-bg-new-enabled: var(--palette-purple-600); /** Use for background to indicate new or recently modified information to users. */
+  --color-bg-new-hovered: var(--palette-purple-500); /** Use for background to indicate new or recently modified information to users. */
+  --color-bg-new-subtle-enabled: var(--palette-purple-100); /** Use for background that require a subtle emphasis to indicate new or recently modified information to users. */
+  --color-bg-new-subtle-hovered: var(--palette-purple-200); /** Use for background that require a subtle emphasis to indicate new or recently modified information to users. */
+  --color-bg-update-enabled: var(--palette-yellow-600); /** Use for background to indicate recently refreshed or updated information to users */
+  --color-bg-update-hovered: var(--palette-yellow-500); /** Use for background to indicate recently refreshed or updated information to users */
+  --color-bg-update-subtle-enabled: var(--palette-yellow-100); /** Use for background that require a subtle emphasis to indicate recently refreshed or updated information to users */
+  --color-bg-update-subtle-hovered: var(--palette-yellow-200); /** Use for background that require a subtle emphasis to indicate recently refreshed or updated information to users */
+  --color-bg-accent-pink-enabled: var(--palette-pink-600); /** Use for background of pink color when there is no meaning tied to the color */
+  --color-bg-accent-pink-hovered: var(--palette-pink-500); /** Use for background of pink color when there is no meaning tied to the color */
+  --color-bg-accent-pink-subtle-enabled: var(--palette-pink-100); /** Use for background that require a subtle emphasis of pink color when there is no meaning tied to the color */
+  --color-bg-accent-pink-subtle-hovered: var(--palette-pink-200); /** Use for background that require a subtle emphasis of pink color when there is no meaning tied to the color */
+  --color-bg-accent-aqua-enabled: var(--palette-aqua-600); /** Use for background of aqua color when there is no meaning tied to the color */
+  --color-bg-accent-aqua-hovered: var(--palette-aqua-500); /** Use for background of aqua color when there is no meaning tied to the color */
+  --color-bg-accent-aqua-subtle-enabled: var(--palette-aqua-100); /** Use for background that require a subtle emphasis of aqua color when there is no meaning tied to the color */
+  --color-bg-accent-aqua-subtle-hovered: var(--palette-aqua-200); /** Use for background that require a subtle emphasis of aqua color when there is no meaning tied to the color */
+  --color-bg-accent-mint-enabled: var(--palette-mint-600); /** Use for background of mint color when there is no meaning tied to the color */
+  --color-bg-accent-mint-hovered: var(--palette-mint-500); /** Use for background of mint color when there is no meaning tied to the color */
+  --color-bg-accent-mint-subtle-enabled: var(--palette-mint-100); /** Use for background that require a subtle emphasis of mint color when there is no meaning tied to the color */
+  --color-bg-accent-mint-subtle-hovered: var(--palette-mint-200); /** Use for background that require a subtle emphasis of mint color when there is no meaning tied to the color */
+  --color-outline-bold: var(--palette-neutral-600); /** Use for outline that require bold emphasis */
+  --color-outline-default: var(--palette-neutral-300); /** Use for default outline of most UI interfaces */
+  --color-outline-subtle: var(--palette-neutral-100); /** Use for outline that require a subtle emphasis */
+  --color-outline-inverse: var(--palette-neutral-0); /** Use for outline that require a lighter color to ensure visibility and contrast on bold backgrounds */
+  --color-outline-brand-bold: var(--palette-blue-600);
+  --color-outline-brand-default: var(--palette-blue-300); /** Use for outline within primary components with a subtle or non-color background hue */
+  --color-outline-brand-subtle: var(--palette-blue-100);
+  --color-outline-danger-bold: var(--palette-red-600);
+  --color-outline-danger-default: var(--palette-red-300); /** Use for outline to indicate critical actions or errors to users. */
+  --color-outline-danger-subtle: var(--palette-red-100); /** Use for outline that require a subtle emphasis to indicate critical actions or errors to users. */
+  --color-outline-success-bold: var(--palette-green-600);
+  --color-outline-success-default: var(--palette-green-300); /** Use for outline to indicate a favorable outcome such as input field success messaging. */
+  --color-outline-success-subtle: var(--palette-green-100); /** Use for outline that require a subtle emphasis to indicate a favorable outcome such as input field success messaging. */
+  --color-outline-info-bold: var(--palette-light-blue-600);
+  --color-outline-info-default: var(--palette-light-blue-300); /** Use for outline to provide extra information, explanations, or context for users, */
+  --color-outline-info-subtle: var(--palette-light-blue-100); /** Use for outline that require a subtle emphasis to provide extra information, explanations, or context for users, */
+  --color-outline-warning-bold: var(--palette-orange-600);
+  --color-outline-warning-default: var(--palette-orange-300); /** Use for outline to signify caution, notices, or non-critical alerts to users. */
+  --color-outline-warning-subtle: var(--palette-orange-100); /** Use for outline that require a subtle emphasis to signify caution, notices, or non-critical alerts to users. */
+  --color-outline-new-bold: var(--palette-purple-600);
+  --color-outline-new-default: var(--palette-purple-300); /** Use for outline to indicate new or recently modified information to users. */
+  --color-outline-new-subtle: var(--palette-purple-100);
+  --color-outline-update-bold: var(--palette-yellow-600);
+  --color-outline-update-default: var(--palette-yellow-300); /** Use for outline to indicate recently refreshed or updated information to users */
+  --color-outline-update-subtle: var(--palette-yellow-100);
+  --color-outline-accent-pink-bold: var(--palette-pink-600);
+  --color-outline-accent-pink-default: var(--palette-pink-300); /** Use for outline of pink color when there is no meaning tied to the color */
+  --color-outline-accent-pink-subtle: var(--palette-pink-100);
+  --color-outline-accent-aqua-bold: var(--palette-aqua-600);
+  --color-outline-accent-aqua-default: var(--palette-aqua-300); /** Use for outline of aqua color when there is no meaning tied to the color */
+  --color-outline-accent-aqua-subtle: var(--palette-aqua-100);
+  --color-outline-accent-mint-bold: var(--palette-mint-600);
+  --color-outline-accent-mint-default: var(--palette-mint-300); /** Use for outline of mint color when there is no meaning tied to the color */
+  --color-outline-accent-mint-subtle: var(--palette-mint-100);
+  --typography-size-heading1: var(--font-size-64); /** Use for font size of the most prominent headings to make catchy titles, such as main titles on landing page */
+  --typography-size-heading2: var(--font-size-32); /** Use for font size of the secondary headings that are slightly less prominent than the main title such as secondary titles on landing page */
+  --typography-size-heading3: var(--font-size-24); /** Use for font size of the headings that require the highest level of emphasis within Enable's products, such as page titles or important headers within sections */
+  --typography-size-heading4: var(--font-size-20); /** Use for font size of the headings that require a significant level of emphasis within Enable's products, such as page titles or headers within sections */
+  --typography-size-heading5: var(--font-size-16); /** Use for font size of the headings that require a less level of emphasis within Enable's products, such as feature title or tab title */
+  --typography-size-heading6: var(--font-size-14); /** Use for font size to the least prominent headings, suitable for the smallest sections or specific points within detailed content such as heading of tabs */
+  /**
+   * "Use for font size of the primary body text, ensuring clear readability and consistency such as main paragraphs
+   * Descriptive text and Long-form content"
+   */
+  --typography-size-body1: var(--font-size-16);
+  /**
+   * "Use for font size of the primary body text, ensuring clear readability and consistency such as main paragraphs
+   * Descriptive text and Long-form content"
+   */
+  --typography-size-body2: var(--font-size-14);
+  --typography-size-body3: var(--font-size-12); /** Use for font size of the secondary body text, which needs to be less prominent than default body text such as meta data descriptions, breadcrumps */
+  --typography-size-body4: var(--font-size-11); /** Use for font size of the text elements that need subtle emphasis, supporting other body text elements such as description text under secondary body text */
+  --typography-size-body5: var(--font-size-8); /** Use for the font size of the least prominent body text which is in data-heavy layouts and small components, such as chips, */
+  --typography-size-label: var(--font-size-12); /** Use for font size of the text elements that serve as labels, providing clear and concise information such as form label, input field label */
+  --typography-size-caption1: var(--font-size-14); /** Use for font size of the text elements that are in all capital letters, providing primary captions with clear and subtle emphasis such as tags */
+  --typography-size-caption2: var(--font-size-8); /** Use for font size of the text elements that are in all capital letters, providing secondary captions with a more subtle level of emphasis such as tags */
+  --typography-size-button-sm: var(--font-size-12); /** Use for font size of the text elements of the button component */
+  --typography-size-button-md: var(--font-size-14); /** Use for font size of the text elements of the button component */
+  --typography-line-height-heading1: var(--font-line-height-80); /** Use for line height of the most prominent headings to create catchy titles, specifically apply for text with font size "heading1" */
+  --typography-line-height-heading2: var(--font-line-height-40); /** Use for line height of the secondary headings that are slightly less prominent than the main title, specifically apply for text with font size "heading2" */
+  --typography-line-height-heading3: var(--font-line-height-32); /** Use for line height of the headings that require the highest level of emphasis within Enable's products, specifically apply for text with font size "heading3" */
+  --typography-line-height-heading4: var(--font-line-height-24); /** Use for line height of the headings that require a significant level of emphasis within Enable's products, specifically apply for text with font size "heading4" */
+  --typography-line-height-heading5: var(--font-line-height-24); /** Use for line height of the headings that require a less level of emphasis within Enable's products, specifically apply for text with font size "heading5" */
+  --typography-line-height-heading6: var(--font-line-height-20); /** Use for line height of the least prominent headings, suitable for the smallest sections or specific points within detailed content, specifically apply for text with font size "heading6" */
+  --typography-line-height-body1: var(--font-line-height-24); /** Use for line height of the biggest body text that requires more emphasis than the default body text, specifically apply for text with font size "body1" */
+  --typography-line-height-body2: var(--font-line-height-20); /** Use for line height of the primary body text, ensuring clear readability and consistency, specifically apply for text with font size "body2" */
+  --typography-line-height-body3: var(--font-line-height-16); /** Use for line height of the secondary body text, which needs to be less prominent than default body text, specifically apply for text with font size "body3" */
+  --typography-line-height-body4: var(--font-line-height-16); /** Use for line height  of the text elements that need subtle emphasis, supporting other body text elements,specifically apply for text with font size "body4" */
+  --typography-line-height-body5: var(--font-line-height-12); /** Use for line height of the least prominent body text which is in data-heavy layouts and small components, specifically apply for text with font size "body5" */
+  --typography-line-height-label: var(--font-line-height-16); /** Use for line height of the text elements that serve as labels, providing clear and concise information */
+  --typography-line-height-caption1: var(--font-line-height-20); /** Use for line height of the text elements that are in all capital letters, providing primary captions with clear and subtle emphasis specifically apply for text with font size "caption1" */
+  --typography-line-height-caption2: var(--font-line-height-12); /** Use for line height of the text elements that are in all capital letters, providing secondary captions with clear and subtle emphasis specifically apply for text with font size "caption2" */
+  --typography-line-height-button-sm: var(--font-line-height-16); /** Use for line height of the text elements of the button component */
+  --typography-line-height-button-md: var(--font-line-height-20); /** Use for line height of the text elements of the button component */
+  --typography-weight-heading1: var(--font-weight-regular); /** Use for font weight of the text elements that require regular emphasis, specifically apply for text with font size "heading1" */
+  --typography-weight-heading2: var(--font-weight-semibold); /** Use for font weight of the text elements that require moderate level of emphasis, specifically apply for text with font size "heading2" */
+  --typography-weight-heading3: var(--font-weight-medium); /** Use for font weight of the text elements that require subtle emphasis, specifically apply for text with font size "heading3" */
+  --typography-weight-heading4: var(--font-weight-semibold); /** Use for font weight of the text elements that require moderate level of emphasis, specifically apply for text with font size "heading4" */
+  --typography-weight-heading5: var(--font-weight-medium); /** Use for font weight of the text elements that require subtle emphasis, specifically apply for text with font size "heading5" */
+  --typography-weight-heading6: var(--font-weight-medium); /** Use for font weight of the text elements that require subtle emphasis, specifically apply for text with font size "heading6" */
+  --typography-weight-body1: var(--font-weight-regular); /** Use for font weight of the text elements that require regular emphasis, specifically apply for text with font size "body1" */
+  --typography-weight-body4: var(--font-weight-regular); /** Use for font weight of the text elements that require regular emphasis, specifically apply for text with font size "body4" */
+  --typography-weight-body5: var(--font-weight-regular); /** Use for font weight of the text elements that require regular emphasis, specifically apply for text with font size "body5" */
+  --typography-weight-label: var(--font-weight-medium); /** Use for font weight of the text elements that require subtle emphasis, specifically apply for label text */
+  --typography-weight-caption1: var(--font-weight-semibold); /** Use for font weight of the text elements that require moderate level of emphasis, specifically apply for text with font size "caption1" */
+  --typography-weight-caption2: var(--font-weight-semibold); /** Use for font weight of the text elements that require moderate level of emphasis, specifically apply for text with font size "captioln2" */
+  --typography-weight-body2-regular: var(--font-weight-regular); /** Use for font weight of the text elements that require regular emphasis, specifically apply for text with font size "body2" */
+  --typography-weight-body2-medium: var(--font-weight-medium); /** Use for font weight of the text elements that require regular emphasis, specifically apply for text with font size "body2" */
+  --typography-weight-body3-regular: var(--font-weight-regular); /** Use for font weight of the text elements that require regular emphasis, specifically apply for text with font size "body3" */
+  --typography-weight-body3-medium: var(--font-weight-medium); /** Use for font weight of the text elements that require regular emphasis, specifically apply for text with font size "body3" */
+  --typography-weight-button-sm: var(--font-weight-medium); /** Use for font weight of the text elements of the button component */
+  --typography-weight-button-md: var(--font-weight-medium); /** Use for font weight of the text elements of the button component */
+  --elevation-shadow-level1: var(--palette-neutral-300-a); /** Use for actionable elements that are to provide a subtle yet noticeable separation from the main content such as main CTA Buttons, Navigation Bars */
+  --elevation-shadow-level2: var(--palette-neutral-200-a); /** Use for elements that temporarily rise above others during interactions, signaling an active or dynamic state such as draging an item or hover state of cards */
+  --elevation-shadow-level3: var(--palette-neutral-200-a); /** Use for floating elements that have a connection to the layout itself, usually an extension to a layout item.E.g. popover lists (Select, Dropdown, etc.), floating panels (Color picker, Date-time picker), Tooltips, FAB etc. */
+  /**
+   * Use for floating elements that are not part of the layout, and fully detached from it.
+   * E.g. Dialogs, Snack Bars, floating Notifications, Steps bar, etc.
+   */
+  --elevation-shadow-level4: var(--palette-neutral-200-a);
+  --elevation-shadow-level4-soft: var(--palette-neutral-50-a); /** Use for cards,widgets or tables as a way to provide additional hierarchy or emphasis and differentiate from other elements. */
+}
